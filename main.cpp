@@ -20,6 +20,7 @@ public:
 
      void Clear()
     {
+         system("cls");
         _Result = 0;
         _PreviousResult = 0;
         _LastOperation = "Clear ";
